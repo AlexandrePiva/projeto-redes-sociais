@@ -14,8 +14,9 @@ body {
 }
 
 body {
-  background: url(../imagens/fundo-madeira.jpg) no-repeat top center fixed;
-  background-size: cover;
+  /*background: url(../imagens/fundo-madeira.jpg) no-repeat top center fixed;
+  background-size: cover;*/
+  background: url(../imagens/fundo-madeira.jpg) top center / cover no-repeat fixed;
 }
 
 main {
