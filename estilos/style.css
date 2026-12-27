@@ -16,7 +16,8 @@ body {
 body {
   /*background: url(../imagens/fundo-madeira.jpg) no-repeat top center fixed;
   background-size: cover;*/
-  background: url(../imagens/fundo-madeira.jpg) top center / cover no-repeat fixed;
+  background: url(../imagens/fundo-madeira.jpg) top center / cover no-repeat
+    fixed;
 }
 
 main {
@@ -30,6 +31,14 @@ section#telefone {
   left: 50%;
   transform: translate(-50%, -50%);
   height: 627px;
-  width: 311px;
+  width: 312px;
   background: url("../imagens/frame-iphone.png") no-repeat;
+}
+
+iframe#tela {
+    position: relative;
+    top: 80px;
+    left: 22px;
+    width: 269px;
+    height: 471px;
 }
