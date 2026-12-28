@@ -14,8 +14,10 @@ body {
 }
 
 body {
-  /*background: url(../imagens/fundo-madeira.jpg) no-repeat top center fixed;
-  background-size: cover;*/
+  /*
+  background: url(../imagens/fundo-madeira.jpg) no-repeat top center fixed;
+  background-size: cover;
+  */
   background: url(../imagens/fundo-madeira.jpg) top center / cover no-repeat
     fixed;
 }
@@ -43,21 +45,23 @@ iframe#tela {
   height: 471px;
 }
 
-section#redes-sociais{
-    text-align: right;
+section#redes-sociais {
+  text-align: right; /*Alinha os botões das redes sociais à direita*/
 }
 
 section#redes-sociais img {
-    width: 50px;
-    margin: 10px;
-    border-radius: 50%;
-    box-shadow: 2px 2px 5px rgb(0, 0, 0, 0.4);
-    box-sizing: border-box;
+  width: 50px;
+  margin: 10px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 5px rgb(0, 0, 0, 0.4);
+  box-sizing: border-box;
 }
 
 section#redes-sociais img:hover {
-    border: 2px solid rgba(255, 255, 255, 0.2);
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 10px rgb(0, 0, 0, 0.4);
-    transition: transform 0.25s, border .4s;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 10px rgb(0, 0, 0, 0.4);
+  transition:
+    transform 0.25s,
+    border 0.4s;
 }
